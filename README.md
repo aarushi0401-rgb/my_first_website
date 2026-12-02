@@ -23,6 +23,6 @@
 - Improving programming and problem-solving skills.
 
 ## Connect With Me
-- LinkedIn: [www.linkedin.com/in/aarushi-u-223943453]
+- LinkedIn: [www.linkedin.com/in/aarushi-223943453]
 - Email: [2601410076@krmu.edu.in]
 - GitHub: [https://github.com/aarushi0401-rgb/my_first_website.git]
